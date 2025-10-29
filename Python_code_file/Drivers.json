@@ -1,0 +1,22 @@
+[
+    {
+        "name": "John Smith",
+        "username": "John",
+        "id": "dr001"
+    },
+    {
+        "name": "Lisa Johnson",
+        "username": "Lisa",
+        "id": "dr002"
+    },
+    {
+        "name": "Michael Brown",
+        "username": "Michael",
+        "id": "dr003"
+    },
+    {
+        "name": "Sarah Davis",
+        "username": "Sarah",
+        "id": "dr004"
+    }
+]
